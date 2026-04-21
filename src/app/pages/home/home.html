@@ -1,0 +1,370 @@
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <div class="hero-badge"><i class="bi bi-circle-fill" style="font-size:0.5rem;"></i> 100% Farm to Table</div>
+        <h1>The Smarter Way to Buy <span class="highlight">Fresh Produce</span></h1>
+        <p class="mt-3">Each item in your cart goes directly to the farmer who grew it. No middlemen. Real freshness.</p>
+        <div class="d-flex gap-3 mt-4 flex-wrap">
+          <button class="btn px-4 py-2 fw-600 rounded-3" style="background:var(--accent);color:#fff;font-family:Poppins,sans-serif;">Shop Now</button>
+          <button class="btn px-4 py-2 fw-600 rounded-3" style="background:var(--surface2);color:var(--text);border:1px solid var(--border);font-family:Poppins,sans-serif;">Meet Farmers</button>
+        </div>
+        <div class="row g-3 mt-4">
+          <div class="col-4"><div class="stat-card"><div class="stat-num">120+</div><div class="stat-label">Farmers</div></div></div>
+          <div class="col-4"><div class="stat-card"><div class="stat-num">500+</div><div class="stat-label">Products</div></div></div>
+          <div class="col-4"><div class="stat-card"><div class="stat-num">10k+</div><div class="stat-label">Orders</div></div></div>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center mt-5 mt-lg-0">
+        <img src="https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600" class="hero-img" alt="Fresh vegetables" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<div class="container py-5">
+
+  <!-- Categories -->
+  <div class="d-flex gap-2 flex-wrap mb-4">
+    <button class="cat-tab active">All Products</button>
+    <button class="cat-tab">Vegetables</button>
+    <button class="cat-tab">Fruits</button>
+    <button class="cat-tab">Grains</button>
+    <button class="cat-tab">Herbs & Spices</button>
+    <button class="cat-tab">Dairy</button>
+  </div>
+
+  <!-- Farmer 1 -->
+  <div class="farmer-strip">
+    <img src="https://images.pexels.com/photos/1139556/pexels-photo-1139556.jpeg?auto=compress&cs=tinysrgb&w=100" class="farmer-avatar" alt="Farmer" />
+    <div>
+      <div class="farmer-name">Ramu Kisan's Farm</div>
+      <div class="farmer-loc"><i class="bi bi-geo-alt"></i> Nashik, Maharashtra</div>
+    </div>
+    <span class="verified-badge ms-2"><i class="bi bi-check-circle-fill"></i> Verified</span>
+    <div class="ms-auto" style="font-size:0.78rem;color:var(--muted);">Certified Organic · Est. 2012</div>
+  </div>
+
+  <div class="row g-4 mb-5">
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2286776/pexels-photo-2286776.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Potato" />
+          <span class="vendor-tag">Ramu Kisan</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Desi Potato</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Ramu Kisan · Nashik</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹28</span><span class="product-unit">/ kg</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Desi Potato','Ramu Kisan','Nashik',28,'kg',this,'https://images.pexels.com/photos/2286776/pexels-photo-2286776.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Tomato" />
+          <span class="vendor-tag">Ramu Kisan</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Country Tomato</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Ramu Kisan · Nashik</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹35</span><span class="product-unit">/ kg</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Country Tomato','Ramu Kisan','Nashik',35,'kg',this,'https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2255935/pexels-photo-2255935.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Onion" />
+          <span class="vendor-tag">Ramu Kisan</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Red Onion</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Ramu Kisan · Nashik</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹22</span><span class="product-unit">/ kg</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Red Onion','Ramu Kisan','Nashik',22,'kg',this,'https://images.pexels.com/photos/2255935/pexels-photo-2255935.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/4750273/pexels-photo-4750273.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Garlic" />
+          <span class="vendor-tag">Ramu Kisan</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Desi Garlic</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Ramu Kisan · Nashik</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹120</span><span class="product-unit">/ kg</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Desi Garlic','Ramu Kisan','Nashik',120,'kg',this,'https://images.pexels.com/photos/4750273/pexels-photo-4750273.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Farmer 2 -->
+  <div class="farmer-strip">
+    <img src="https://images.pexels.com/photos/2382665/pexels-photo-2382665.jpeg?auto=compress&cs=tinysrgb&w=100" class="farmer-avatar" alt="Farmer" />
+    <div>
+      <div class="farmer-name">Suresh Organic Farm</div>
+      <div class="farmer-loc"><i class="bi bi-geo-alt"></i> Pune, Maharashtra</div>
+    </div>
+    <span class="verified-badge ms-2"><i class="bi bi-check-circle-fill"></i> Verified</span>
+    <div class="ms-auto" style="font-size:0.78rem;color:var(--muted);">Pesticide Free · Est. 2009</div>
+  </div>
+
+  <div class="row g-4 mb-5">
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1640778/pexels-photo-1640778.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Coriander" />
+          <span class="vendor-tag">Suresh Farm</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Fresh Dhaniya</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Suresh · Pune</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹15</span><span class="product-unit">/ bunch</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Fresh Dhaniya','Suresh Organic Farm','Pune',15,'bunch',this,'https://images.pexels.com/photos/1640778/pexels-photo-1640778.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2329440/pexels-photo-2329440.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Spinach" />
+          <span class="vendor-tag">Suresh Farm</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Baby Spinach</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Suresh · Pune</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹40</span><span class="product-unit">/ kg</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Baby Spinach','Suresh Organic Farm','Pune',40,'kg',this,'https://images.pexels.com/photos/2329440/pexels-photo-2329440.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/3650164/pexels-photo-3650164.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Broccoli" />
+          <span class="vendor-tag">Suresh Farm</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Broccoli</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Suresh · Pune</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹80</span><span class="product-unit">/ piece</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Broccoli','Suresh Organic Farm','Pune',80,'piece',this,'https://images.pexels.com/photos/3650164/pexels-photo-3650164.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/533360/pexels-photo-533360.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Capsicum" />
+          <span class="vendor-tag">Suresh Farm</span>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Green Capsicum</div>
+          <div class="product-farmer"><i class="bi bi-person"></i> Suresh · Pune</div>
+          <div class="d-flex align-items-baseline gap-1"><span class="product-price">₹60</span><span class="product-unit">/ kg</span></div>
+          <div class="qty-row">
+            <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+            <button class="add-cart-btn" onclick="addToCart('Green Capsicum','Suresh Organic Farm','Pune',60,'kg',this,'https://images.pexels.com/photos/533360/pexels-photo-533360.jpeg?auto=compress&cs=tinysrgb&w=100')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" style="width:420px;">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag"></i> Your Cart</h5>
+    <button type="button" class="btn-close-custom" data-bs-dismiss="offcanvas"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="offcanvas-body p-4">
+    <div id="cartEmpty" class="text-center py-5">
+      <i class="bi bi-bag" style="font-size:3rem;color:var(--muted)"></i>
+      <p class="mt-3 fw-600" style="color:var(--muted)">Your cart is empty</p>
+      <p style="font-size:0.83rem;color:var(--muted)">Add fresh produce from our farmers!</p>
+    </div>
+    <div id="cartItems"></div>
+    <div id="cartFooter" style="display:none;">
+      <div class="cart-total-bar d-flex justify-content-between align-items-center">
+        <span class="cart-total-label">Total Amount</span>
+        <span class="cart-total-val" id="cartTotal">₹0</span>
+      </div>
+      <button class="place-order-btn" onclick="placeOrder()">
+        <i class="bi bi-check2-circle"></i> Place Order — Send to Farmers
+      </button>
+      <p class="text-center mt-2" style="font-size:0.75rem;color:var(--muted)">Each farmer receives their own order automatically</p>
+    </div>
+  </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal fade" id="orderModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-receipt"></i> Order Confirmed!</h5>
+        <button type="button" class="btn-close-custom" data-bs-dismiss="modal"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="order-success-badge">
+          <i class="bi bi-patch-check-fill" style="font-size:2rem;"></i>
+          <div class="fw-700 mt-2">Order split & sent to each farmer!</div>
+          <div style="font-size:0.8rem;margin-top:4px;color:var(--muted);">You'll receive individual confirmations from each farm.</div>
+        </div>
+        <div class="fw-700 mb-3" style="font-size:0.8rem;color:var(--muted);letter-spacing:0.08em;">VENDOR-WISE ORDER BREAKDOWN</div>
+        <div id="orderVendorList"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn rounded-3 px-4 fw-600" style="background:var(--accent);color:#fff;font-family:Poppins,sans-serif;" data-bs-dismiss="modal" onclick="clearCart()">Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  let cart = [];
+
+  function changeQty(btn, delta) {
+    const row = btn.closest('.qty-row');
+    const valEl = row.querySelector('.qty-val');
+    let v = parseInt(valEl.textContent) + delta;
+    if (v < 1) v = 1;
+    if (v > 20) v = 20;
+    valEl.textContent = v;
+  }
+
+  function addToCart(name, farmer, location, price, unit, btn, img) {
+    const row = btn.closest('.qty-row');
+    const qty = parseInt(row.querySelector('.qty-val').textContent);
+    const existing = cart.find(i => i.name === name && i.farmer === farmer);
+    if (existing) { existing.qty += qty; } else { cart.push({ name, farmer, location, price, unit, qty, img }); }
+    row.querySelector('.qty-val').textContent = 1;
+    renderCart();
+    btn.textContent = 'Added!';
+    btn.style.opacity = '0.65';
+    setTimeout(() => { btn.textContent = 'Add to Cart'; btn.style.opacity = ''; }, 1200);
+  }
+
+  function removeFromCart(idx) { cart.splice(idx, 1); renderCart(); }
+
+  function renderCart() {
+    const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    const count = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cartCount').textContent = count;
+
+    if (cart.length === 0) {
+      document.getElementById('cartEmpty').style.display = '';
+      document.getElementById('cartItems').innerHTML = '';
+      document.getElementById('cartFooter').style.display = 'none';
+      return;
+    }
+
+    document.getElementById('cartEmpty').style.display = 'none';
+    document.getElementById('cartFooter').style.display = '';
+    document.getElementById('cartTotal').textContent = '₹' + total;
+
+    const groups = {};
+    cart.forEach((item, idx) => {
+      if (!groups[item.farmer]) groups[item.farmer] = [];
+      groups[item.farmer].push({ ...item, idx });
+    });
+
+    let html = '';
+    for (const farmer in groups) {
+      html += `<div class="vendor-group-header"><i class="bi bi-shop"></i>${farmer}</div>`;
+      groups[farmer].forEach(item => {
+        html += `<div class="cart-item">
+          <img src="${item.img}" class="cart-item-img" alt="${item.name}" />
+          <div class="flex-grow-1">
+            <div class="cart-item-name">${item.name}</div>
+            <div class="cart-item-farmer">${item.qty} ${item.unit} × ₹${item.price}</div>
+          </div>
+          <div class="cart-item-price">₹${item.price * item.qty}</div>
+          <button class="cart-item-remove" onclick="removeFromCart(${item.idx})"><i class="bi bi-x-circle"></i></button>
+        </div>`;
+      });
+    }
+    document.getElementById('cartItems').innerHTML = html;
+  }
+
+  function placeOrder() {
+    const groups = {};
+    cart.forEach(item => {
+      if (!groups[item.farmer]) groups[item.farmer] = { location: item.location, items: [] };
+      groups[item.farmer].items.push(item);
+    });
+
+    let html = '';
+    for (const farmer in groups) {
+      const g = groups[farmer];
+      const farmerTotal = g.items.reduce((s, i) => s + i.price * i.qty, 0);
+      html += `<div class="order-vendor-card">
+        <div class="order-vendor-title"><i class="bi bi-shop-window"></i>${farmer}<small style="color:var(--muted);font-size:0.75rem;font-weight:500;"> · ${g.location}</small></div>`;
+      g.items.forEach(item => {
+        html += `<div class="order-item-row"><span>${item.name} × ${item.qty} ${item.unit}</span><span style="color:var(--accent);">₹${item.price * item.qty}</span></div>`;
+      });
+      html += `<div class="order-vendor-total">Subtotal: ₹${farmerTotal}</div></div>`;
+    }
+
+    document.getElementById('orderVendorList').innerHTML = html;
+    const offcanvas = bootstrap.Offcanvas.getInstance(document.getElementById('cartOffcanvas'));
+    if (offcanvas) offcanvas.hide();
+    setTimeout(() => new bootstrap.Modal(document.getElementById('orderModal')).show(), 300);
+  }
+
+  function clearCart() { cart = []; renderCart(); }
+  renderCart();
+</script>
