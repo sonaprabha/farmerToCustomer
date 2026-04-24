@@ -3,11 +3,10 @@ import { RouterOutlet } from '@angular/router';
 import { Header } from './shared/header/header';
 import { Footer } from './shared/footer/footer';
 import { Home } from './pages/home/home';
-import { Dashbord } from './pages/dashbord/dashbord';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Header,Footer,Home, Dashbord],
+  imports: [RouterOutlet, Header,Footer,Home],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

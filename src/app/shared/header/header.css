@@ -1,0 +1,26 @@
+.welcome-text {
+  color: white;
+  margin-right: 15px;
+  font-size: 1rem;
+}
+
+.welcome-text strong {
+  color: #ffcc00; /* नावासाठी थोडा वेगळा रंग जो हायलाईट होईल */
+  text-transform: capitalize;
+}
+
+nav ul {
+  display: flex;             /* Align items horizontally */
+  list-style: none;          /* Remove bullet points */
+  gap: 20px;                 /* Add spacing between items */
+  justify-content: flex-end; /* Push menu to the right (as seen in your screenshot) */
+}
+nav li {
+  display: inline-block;
+  margin-right: 15px;
+  color: #ffff !important ;
+}
+nav li a{
+  color: #ffff !important ;
+  list-style: none;;
+}
